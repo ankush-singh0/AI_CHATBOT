@@ -1,0 +1,17 @@
+# ─────────────────────────────────────────────
+# AI Chatbot - Python Dependencies
+# Install with: pip install -r requirements.txt
+# Python 3.10+ recommended
+# ─────────────────────────────────────────────
+
+# Web Framework
+Flask==3.1.3
+
+# Natural Language Processing
+nltk==3.9.3
+
+# Deep Learning (PyTorch)
+torch==2.10.0
+
+# Transformer Models (Hugging Face)
+transformers==5.2.0

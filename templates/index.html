@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <h2>💬 Chats</h2>
+        <button onclick="startNewChat()">+ New Chat</button>
+        <button onclick="loadHistory()">Load History</button>
+    </div>
+
+    <!-- Chat Section -->
+    <div class="chat-section">
+
+        <div class="chat-header">
+            🤖 AI Assistant
+        </div>
+
+        <div class="chat-box" id="chatbox">
+            <!-- Messages appear here dynamically -->
+        </div>
+
+        <div class="input-area">
+            <input 
+                type="text" 
+                id="message" 
+                placeholder="Message ChatGPT..." 
+                autocomplete="off"
+                onkeydown="if(event.key === 'Enter') sendMessage()"
+            >
+            <button onclick="sendMessage()">➤</button>
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
